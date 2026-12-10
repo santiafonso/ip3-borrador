@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuestas de logo IP3</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;700;800;900&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a design review sheet for the family to choose from
+   IDEA a printer's proof sheet: each option shown on paper, on black and at real small sizes
+   PICTURE the three logos themselves, large, side by side with their real-size tests
+   COLOUR paper white, ink black, CMYK only inside the logos
+   TYPE Montserrat 800 + Inter
+   LAYOUT laptop: one row per option, big lockup left, variants right; phone: stacked */
+:root{--paper:#fff;--ink:#141414;--soft:#555;--line:#e2e2e2;--c:#00a0e3;--m:#e5007d;--y:#ffd400}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f4f4f2;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Montserrat,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4vw,46px);font-weight:800}
+h2{font-size:26px;font-weight:800}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:auto}
+.intro{display:grid;gap:24px;align-items:center}
+.intro p{margin:12px 0 0;color:var(--soft);font-size:17px;max-width:36em}
+.ref{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 22px;display:flex;align-items:center;gap:18px}
+.ref img{height:80px;width:auto}
+.ref span{font-size:14px;color:var(--soft)}
+.opt{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px);display:grid;gap:24px;margin-top:24px}
+.opt header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.opt header p{margin:0;color:var(--soft)}
+.tag{font-weight:700;color:var(--m)}
+.grid{display:grid;gap:16px}
+.big{border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;padding:clamp(20px,4vw,48px);min-height:260px;--ink-l:#141414;--grey:#4b4b50;--gap:#fff;--badge:#141414;--badge-ink:#fff}
+.big svg{width:100%;max-width:440px;height:auto;overflow:visible}
+.side{display:grid;gap:16px;grid-template-rows:auto auto}
+.dark{background:#141414;border-radius:12px;display:grid;place-items:center;padding:28px;--ink-l:#fff;--grey:#c9c9cc;--gap:#141414;--badge:#fff;--badge-ink:#141414}
+.dark svg{width:100%;max-width:300px;height:auto;overflow:visible}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;--ink-l:#141414;--grey:#4b4b50;--gap:#fff;--badge:#141414;--badge-ink:#fff}
+.mini{border:1px solid var(--line);border-radius:12px;padding:14px 10px;display:grid;justify-items:center;align-content:center;gap:8px;font-size:13px;color:var(--soft);text-align:center}
+.mini svg{overflow:visible}
+.pros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;margin:0;padding:0;list-style:none}
+.pros li{border-top:1px solid var(--line);padding-top:10px}
+.pros b{display:block;font-size:14px}
+.note{margin-top:24px;color:var(--soft);font-size:15px}
+@media(min-width:900px){.grid{grid-template-columns:7fr 5fr}.intro{grid-template-columns:minmax(0,1fr) auto}}
+@media(max-width:600px){.pros{grid-template-columns:1fr}.ref{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+
+<!-- Símbolos: cada logo se define una vez y se reutiliza en todas las variantes -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="p3clip"><rect width="120" height="120" rx="28"/></clipPath>
+    <clipPath id="circle120"><circle cx="60" cy="60" r="60"/></clipPath>
+  </defs>
+
+  <!-- 1. Evolución: el logo 2025 redibujado con geometría limpia -->
+  <symbol id="p1-panels">
+    <polygon points="10,14 36,26 36,118 10,130" fill="#00a0e3"/>
+    <polygon points="42,14 68,26 68,118 42,130" fill="#e5007d"/>
+    <polygon points="74,14 100,26 100,118 74,130" fill="#ffd400"/>
+    <rect x="106" y="26" width="27" height="92" style="fill:var(--ink-l)"/>
+  </symbol>
+  <symbol id="p1-lock">
+    <use href="#p1-panels"/>
+    <text x="140" y="118" font-family="Montserrat" font-weight="900" font-size="131" letter-spacing="-4" style="fill:var(--ink-l)">P3</text>
+    <text x="10" y="182" font-family="Montserrat" font-weight="800" font-size="56" textLength="298" lengthAdjust="spacingAndGlyphs" style="fill:var(--grey)">GRÁFICA</text>
+  </symbol>
+
+  <!-- 2. Hojas: tres pliegos en abanico y letra redondeada -->
+  <symbol id="p2-sheets">
+    <rect x="44" y="40" width="56" height="80" rx="12" fill="#ffd400" transform="rotate(16 72 180)" style="stroke:var(--gap);stroke-width:5"/>
+    <rect x="44" y="40" width="56" height="80" rx="12" fill="#00a0e3" transform="rotate(-16 72 180)" style="stroke:var(--gap);stroke-width:5"/>
+    <rect x="44" y="40" width="56" height="80" rx="12" fill="#e5007d" style="stroke:var(--gap);stroke-width:5"/>
+  </symbol>
+  <symbol id="p2-lock">
+    <use href="#p2-sheets"/>
+    <text x="158" y="112" font-family="Nunito" font-weight="900" font-size="104" letter-spacing="-2" style="fill:var(--ink-l)">ip3</text>
+    <text x="316" y="112" font-family="Nunito" font-weight="800" font-size="44" style="fill:var(--grey)">gráfica</text>
+  </symbol>
+
+  <!-- 3. Sello: insignia compacta con la franja CMY del logo 2025 -->
+  <symbol id="p3-badge">
+    <g clip-path="url(#p3clip)">
+      <rect width="120" height="120" style="fill:var(--badge)"/>
+      <rect x="0" width="13" height="120" fill="#00a0e3"/>
+      <rect x="13" width="13" height="120" fill="#e5007d"/>
+      <rect x="26" width="13" height="120" fill="#ffd400"/>
+    </g>
+    <text x="80" y="75" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="40" letter-spacing="-1" style="fill:var(--badge-ink)">IP3</text>
+  </symbol>
+  <symbol id="p3-lock">
+    <use href="#p3-badge"/>
+    <text x="144" y="64" font-family="Montserrat" font-weight="800" font-size="46" letter-spacing="-1" style="fill:var(--ink-l)">IP3 <tspan font-weight="500">Gráfica</tspan></text>
+    <text x="146" y="98" font-family="Inter" font-weight="500" font-size="21" style="fill:var(--grey)">Imprenta en Córdoba</text>
+  </symbol>
+</svg>
+
+<section class="band">
+  <div class="wrap intro">
+    <div>
+      <h1>Tres propuestas de logo para IP3</h1>
+      <p>Todas parten del logo 2025 y mantienen los colores de imprenta (cian, magenta, amarillo y negro). Cada una se muestra en blanco, en negro y al tamaño real de un ícono.</p>
+    </div>
+    <div class="ref"><img src="img/logo-2025.png" alt="Logo actual de IP3 Gráfica, 2025" width="554" height="366"><span>Logo actual (2025),<br>como referencia</span></div>
+  </div>
+</section>
+
+<div class="band" style="padding-top:0">
+<div class="wrap">
+
+  <article class="opt">
+    <header><span class="tag">Opción 1</span><h2>Evolución</h2><p>El mismo logo, redibujado prolijo.</p></header>
+    <div class="grid">
+      <div class="big"><svg viewBox="0 0 320 196" role="img" aria-label="Opción 1: logo IP3 Gráfica con tres paneles de color"><use href="#p1-lock"/></svg></div>
+      <div class="side">
+        <div class="dark"><svg viewBox="0 0 320 196" role="img" aria-label="Opción 1 sobre fondo negro"><use href="#p1-lock"/></svg></div>
+        <div class="minis">
+          <div class="mini"><svg width="72" height="72" viewBox="0 0 140 140"><circle cx="70" cy="70" r="70" fill="#fff" stroke="#e2e2e2"/><g transform="translate(70 70) scale(.74) translate(-71.5 -72)"><use href="#p1-panels"/></g></svg>Perfil de Instagram</div>
+          <div class="mini"><svg width="32" height="32" viewBox="0 0 140 140"><g transform="translate(-2 -2)"><use href="#p1-panels"/></g></svg>Pestaña, 32 px</div>
+          <div class="mini"><svg width="16" height="16" viewBox="0 0 140 140"><g transform="translate(-2 -2)"><use href="#p1-panels"/></g></svg>Ícono, 16 px</div>
+        </div>
+      </div>
+    </div>
+    <ul class="pros">
+      <li><b>Qué cambia</b>Paneles iguales y ángulos exactos, letras parejas y "GRÁFICA" alineada con el ancho de "IP3".</li>
+      <li><b>Por qué</b>Nadie tiene que acostumbrarse a nada: es el logo que ya conocen los clientes, pero más nítido.</li>
+    </ul>
+  </article>
+
+  <article class="opt">
+    <header><span class="tag">Opción 2</span><h2>Hojas</h2><p>Más amigable: hojas en abanico y letra redondeada.</p></header>
+    <div class="grid">
+      <div class="big"><svg viewBox="0 0 480 150" role="img" aria-label="Opción 2: tres hojas de color en abanico y la palabra ip3 gráfica"><use href="#p2-lock"/></svg></div>
+      <div class="side">
+        <div class="dark"><svg viewBox="0 0 480 150" role="img" aria-label="Opción 2 sobre fondo negro"><use href="#p2-lock"/></svg></div>
+        <div class="minis">
+          <div class="mini"><svg width="72" height="72" viewBox="0 0 128 128"><circle cx="64" cy="64" r="64" fill="#fff" stroke="#e2e2e2"/><g transform="translate(64 64) scale(.84) translate(-72 -85)"><use href="#p2-sheets"/></g></svg>Perfil de Instagram</div>
+          <div class="mini"><svg width="32" height="32" viewBox="4 17 136 136"><use href="#p2-sheets"/></svg>Pestaña, 32 px</div>
+          <div class="mini"><svg width="16" height="16" viewBox="4 17 136 136"><use href="#p2-sheets"/></svg>Ícono, 16 px</div>
+        </div>
+      </div>
+    </div>
+    <ul class="pros">
+      <li><b>Qué cambia</b>Los paneles pasan a ser hojas de papel abiertas en abanico, como un muestrario de colores. Letras en minúscula y redondeadas.</li>
+      <li><b>Por qué</b>Es la más cercana y moderna. Conviene si quieren hablarle más a emprendedores y clientes nuevos.</li>
+    </ul>
+  </article>
+
+  <article class="opt">
+    <header><span class="tag">Opción 3</span><h2>Sello</h2><p>Compacta y fácil de reconocer en chico.</p></header>
+    <div class="grid">
+      <div class="big"><svg viewBox="0 0 420 120" role="img" aria-label="Opción 3: insignia negra con franjas de color y el texto IP3 Gráfica"><use href="#p3-lock"/></svg></div>
+      <div class="side">
+        <div class="dark"><svg viewBox="0 0 420 120" role="img" aria-label="Opción 3 sobre fondo negro"><use href="#p3-lock"/></svg></div>
+        <div class="minis">
+          <div class="mini"><svg width="72" height="72" viewBox="0 0 120 120"><g clip-path="url(#circle120)"><rect width="120" height="120" fill="#141414"/><rect width="13" height="120" fill="#00a0e3" x="10"/><rect width="13" height="120" fill="#e5007d" x="23"/><rect width="13" height="120" fill="#ffd400" x="36"/><text x="80" y="75" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="36" fill="#fff">IP3</text></g></svg>Perfil de Instagram</div>
+          <div class="mini"><svg width="32" height="32" viewBox="0 0 120 120"><use href="#p3-badge"/></svg>Pestaña, 32 px</div>
+          <div class="mini"><svg width="16" height="16" viewBox="0 0 120 120"><use href="#p3-badge"/></svg>Ícono, 16 px</div>
+        </div>
+      </div>
+    </div>
+    <ul class="pros">
+      <li><b>Qué cambia</b>Los tres paneles se aplanan en una franja de color dentro de una insignia, como el ícono de una app.</li>
+      <li><b>Por qué</b>Es la que mejor se lee como foto de perfil de WhatsApp e Instagram, en sellos y en etiquetas chicas.</li>
+    </ul>
+  </article>
+
+  <p class="note">Son bocetos para elegir un camino. Con el que elijan se arma la versión final en vectores (los archivos de Corel que están en <code>material</code>), con variantes para fondo claro, oscuro y una sola tinta.</p>
+</div>
+</div>
+
+</body>
+</html>
