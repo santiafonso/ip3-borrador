@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Evita que el modo oscuro forzado de algunos celulares invierta los colores -->
+<meta name="color-scheme" content="only light">
 <title>IP3 Gráfica | Imprenta en Córdoba: tarjetas, folletos y banners</title>
 <meta name="description" content="Imprenta en Córdoba: tarjetas en el día, folletos, banners y stickers. Cotizá tu trabajo y te pasamos el precio por WhatsApp.">
 <!-- Borrador: sacar noindex cuando se publique, pasar og:image a URL completa (https://ip3grafica.com/img/og.jpg)
@@ -28,6 +30,7 @@
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"IP3 Gráfica","description":"Imprenta en Córdoba: tarjetas en el día, folletos, banners, stickers y packaging.","url":"https://ip3grafica.com/","logo":"https://ip3grafica.com/img/logo-2025.png","image":"https://ip3grafica.com/img/og.jpg","areaServed":"Córdoba, Argentina","telephone":"+54 351 881-6675","email":"info@ip3grafica.com","address":{"@type":"PostalAddress","streetAddress":"H. Malvino 2740","addressLocality":"Córdoba","addressRegion":"Córdoba","addressCountry":"AR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"15:00","closes":"18:00"}]}
 </script>
 <style>
+:root{color-scheme:only light}
 /* VOICE everyday business: calm, almost no copy, one action
    IDEA a press sheet: CMYK inks and crop marks, kept sparse
    PICTURE a simple "pliego" with business cards and a flyer, inks arriving in four passes
@@ -178,7 +181,7 @@ footer img{height:40px;width:auto}
 <div class="demo-bar">Vista previa de la web nueva: los botones todavía no mandan mensajes ni llaman.</div>
 <div id="demo-toast" role="status" hidden></div>
 <style>.demo-bar{background:#141414;color:#fff;font:500 14px/1.4 Inter,sans-serif;padding:8px 16px;text-align:center}
-#demo-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:50;max-width:min(92vw,420px);background:#141414;color:#fff;font:500 15px/1.45 Inter,sans-serif;padding:12px 16px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.25)}</style>
+#demo-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:50;max-width:min(92vw,420px);background:#141414;color:#fff;font:500 15px/1.45 Inter,sans-serif;padding:12px 16px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.25);white-space:pre-line}</style>
 <script>{const t=document.getElementById('demo-toast');let h;window.__demo=m=>{t.textContent=m;t.hidden=false;clearTimeout(h);h=setTimeout(()=>{t.hidden=true},3500)};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="https://wa.me"],a[href^="tel:"]');if(!a)return;e.preventDefault();window.__demo(a.href.startsWith('tel:')?'En la web final, esto llama a la gráfica.':'En la web final, esto abre WhatsApp con el mensaje ya escrito.')},true);}</script>
 
