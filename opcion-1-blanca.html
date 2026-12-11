@@ -79,7 +79,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .ubic h2{margin-bottom:20px}
 .dir{margin:0;font:700 clamp(20px,2.2vw,24px)/1.3 Montserrat,Inter,sans-serif}
 .hor{margin:12px 0 0;color:var(--soft);display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
-.link{display:inline-block;margin-top:22px;font-weight:600;color:var(--wa);text-decoration:none}
+.links{display:flex;flex-wrap:wrap;gap:10px 28px;margin:22px 0 0}
+.link{display:inline-block;font-weight:600;color:var(--wa);text-decoration:none}
 .estado{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:#e8e8e5;color:var(--ink);font-size:14px;font-weight:600}
 .estado::before{content:"";width:8px;height:8px;border-radius:50%;background:#8a8a7a}
 .estado.abierto{background:#e1f3e7;color:#0a5c2c}
@@ -185,7 +186,7 @@ footer img{height:40px;width:auto}
 <style>.demo-bar{background:#141414;color:#fff;font:500 14px/1.4 Inter,sans-serif;padding:8px 16px;text-align:center}
 #demo-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:50;max-width:min(92vw,420px);background:#141414;color:#fff;font:500 15px/1.45 Inter,sans-serif;padding:12px 16px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.25);white-space:pre-line}</style>
 <script>{const t=document.getElementById('demo-toast');let h;window.__demo=m=>{t.textContent=m;t.hidden=false;clearTimeout(h);h=setTimeout(()=>{t.hidden=true},3500)};
-document.addEventListener('click',e=>{const g=e.target.closest('a[data-ig]');if(g&&!g.href.startsWith('https://www.instagram.com/')){e.preventDefault();window.__demo('En la web final, esto abre el Instagram de la gráfica.');return}const a=e.target.closest('a[href^="https://wa.me"],a[href^="tel:"],a[href^="mailto:"]');if(!a)return;e.preventDefault();window.__demo(a.href.startsWith('tel:')?'En la web final, esto llama a la gráfica.':a.href.startsWith('mailto:')?'En la web final, esto abre el mail para escribirnos.':'En la web final, esto abre WhatsApp con el mensaje ya escrito.')},true);}</script>
+document.addEventListener('click',e=>{if(e.target.closest('a[href*="writereview"]')){e.preventDefault();window.__demo('En la web final, esto abre Google para dejar una reseña.');return}const g=e.target.closest('a[data-ig]');if(g&&!g.href.startsWith('https://www.instagram.com/')){e.preventDefault();window.__demo('En la web final, esto abre el Instagram de la gráfica.');return}const a=e.target.closest('a[href^="https://wa.me"],a[href^="tel:"],a[href^="mailto:"]');if(!a)return;e.preventDefault();window.__demo(a.href.startsWith('tel:')?'En la web final, esto llama a la gráfica.':a.href.startsWith('mailto:')?'En la web final, esto abre el mail para escribirnos.':'En la web final, esto abre WhatsApp con el mensaje ya escrito.')},true);}</script>
 
 
 <header class="top">
@@ -234,9 +235,12 @@ document.addEventListener('click',e=>{const g=e.target.closest('a[data-ig]');if(
           <h2>Dónde estamos</h2>
           <p class="dir">H. Malvino 2740, Córdoba</p>
           <p class="hor">Lunes a viernes, de 9 a 13 y de 15 a 18 h <span class="estado" id="estado" hidden></span></p>
-          <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=H.+Malvino+2740,+C%C3%B3rdoba" target="_blank" rel="noopener">Cómo llegar →</a>
+          <p class="links">
+            <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=IP3+Gr%C3%A1fica&amp;query_place_id=ChIJL4lqROKYMpQRqIzU-xEoB9k" target="_blank" rel="noopener">Cómo llegar →</a>
+            <a class="link" href="https://search.google.com/local/writereview?placeid=ChIJL4lqROKYMpQRqIzU-xEoB9k" target="_blank" rel="noopener">Dejanos tu reseña →</a>
+          </p>
         </div>
-        <div class="map"><iframe title="Mapa de H. Malvino 2740, Córdoba" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=H.+Malvino+2740,+C%C3%B3rdoba,+Argentina&amp;output=embed"></iframe></div>
+        <div class="map"><iframe title="Mapa de H. Malvino 2740, Córdoba" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=IP3+Gr%C3%A1fica,+Herminio+Malvino+2740,+C%C3%B3rdoba&amp;output=embed"></iframe></div>
       </div>
     </section>
   </div>
@@ -321,16 +325,17 @@ document.addEventListener('click',e=>{const g=e.target.closest('a[data-ig]');if(
         <div>
           <h1 class="page-title">Contacto</h1>
           <dl>
-            <dt>Dirección</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=H.+Malvino+2740,+C%C3%B3rdoba" target="_blank" rel="noopener">H. Malvino 2740, Córdoba</a></dd>
+            <dt>Dirección</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=IP3+Gr%C3%A1fica&amp;query_place_id=ChIJL4lqROKYMpQRqIzU-xEoB9k" target="_blank" rel="noopener">H. Malvino 2740, Córdoba</a></dd>
             <dt>Horario</dt><dd>Lunes a viernes, de 9 a 13 y de 15 a 18 h</dd>
             <dt>Teléfono</dt><dd><a href="tel:+543518816675">0351 881-6675</a></dd>
             <dt>Mail</dt><dd><a href="mailto:ip3impresion@gmail.com">ip3impresion@gmail.com</a></dd>
+            <dt>Opiniones</dt><dd><a href="https://search.google.com/local/writereview?placeid=ChIJL4lqROKYMpQRqIzU-xEoB9k" target="_blank" rel="noopener">Dejanos tu reseña en Google</a></dd>
           </dl>
           <a class="wa" href="#" data-wa="Hola IP3, quiero hacer una consulta.">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
             Escribinos por WhatsApp</a>
         </div>
-        <div class="map"><iframe title="Mapa de H. Malvino 2740, Córdoba" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=H.+Malvino+2740,+C%C3%B3rdoba,+Argentina&amp;output=embed"></iframe></div>
+        <div class="map"><iframe title="Mapa de H. Malvino 2740, Córdoba" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=IP3+Gr%C3%A1fica,+Herminio+Malvino+2740,+C%C3%B3rdoba&amp;output=embed"></iframe></div>
       </div>
     </section>
     <section class="band" style="padding-top:0">
