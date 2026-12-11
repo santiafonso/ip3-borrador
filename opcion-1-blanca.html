@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"IP3 Gráfica","description":"Imprenta en Córdoba: tarjetas en el día, folletos, banners, stickers y packaging.","url":"https://ip3grafica.com/","logo":"https://ip3grafica.com/img/logo-2025.png","image":"https://ip3grafica.com/img/og.jpg","areaServed":"Córdoba, Argentina","telephone":"+54 351 881-6675","email":"info@ip3grafica.com","sameAs":["https://www.instagram.com/ip3grafica/"],"address":{"@type":"PostalAddress","streetAddress":"H. Malvino 2740","addressLocality":"Córdoba","addressRegion":"Córdoba","addressCountry":"AR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"15:00","closes":"18:00"}]}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"IP3 Gráfica","description":"Imprenta en Córdoba: tarjetas en el día, folletos, banners, stickers y packaging.","url":"https://ip3grafica.com/","logo":"https://ip3grafica.com/img/logo-2025.png","image":"https://ip3grafica.com/img/og.jpg","areaServed":"Córdoba, Argentina","telephone":"+54 351 881-6675","email":"ip3impresion@gmail.com","sameAs":["https://www.instagram.com/ip3grafica/","https://www.facebook.com/ip3grafica"],"address":{"@type":"PostalAddress","streetAddress":"H. Malvino 2740","addressLocality":"Córdoba","addressRegion":"Córdoba","addressCountry":"AR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"15:00","closes":"18:00"}]}
 </script>
 <style>
 :root{color-scheme:only light}
@@ -141,13 +141,16 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
 .faq details p{margin:0 0 16px;color:var(--soft);max-width:40em}
 @media(min-width:900px){.faq{grid-template-columns:1fr 2fr}}
 
-footer{border-top:1px solid var(--line);padding:22px max(5vw,16px) 96px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;color:var(--soft);font-size:15px}
+footer{border-top:1px solid var(--line);padding:22px max(5vw,16px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;color:var(--soft);font-size:15px}
 footer img{height:40px;width:auto}
-.float{position:fixed;z-index:20;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));min-height:56px;padding:12px 22px;font-size:17px;box-shadow:0 4px 12px rgba(0,0,0,.22);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s,transform .2s}
-.float.show{opacity:1;transform:none;pointer-events:auto}
-.ig{position:fixed;z-index:20;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;background:radial-gradient(circle at 30% 107%,#fdf497 0 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%);box-shadow:0 4px 12px rgba(0,0,0,.22);transition:transform .15s}
-.ig:hover{transform:scale(1.06)}
-.ig svg{width:28px;height:28px}
+.dock{position:fixed;z-index:20;display:flex;align-items:center;gap:2px;background:#fff}
+.dock a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;color:#4a4a4a;text-decoration:none;flex:none}
+.dock a:hover{background:#f0f0ee;color:var(--ink)}
+.dock svg{width:24px;height:24px}
+.dock .d-wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:auto;height:52px;margin-left:8px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;font:600 17px/1 Inter,sans-serif}
+.dock .d-wa:hover{background:#0a6532;color:#fff}
+@media(min-width:761px){.dock{right:24px;bottom:24px;padding:6px 6px 6px 10px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.16)}footer{padding-bottom:100px}}
+@media(max-width:760px){.dock{left:0;right:0;bottom:0;padding:8px max(12px,env(safe-area-inset-right,0px)) max(8px,env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));border-top:1px solid var(--line);box-shadow:0 -2px 12px rgba(0,0,0,.06)}.dock .d-wa{flex:1}body{padding-bottom:72px}}
 
 /* Variantes de estilo (clase en <body>): t-blanca, t-amarilla (base), t-negra */
 .t-blanca .hero{background:var(--paper)}
@@ -173,7 +176,7 @@ footer img{height:40px;width:auto}
 @media(max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.otros{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.top{position:relative;gap:4px 20px}.top nav{gap:16px;font-size:15px}.brand img{height:46px}}
 @media(max-width:520px){.hero .wa,.cont .wa,.form .wa{width:100%}.row2,.otros{grid-template-columns:1fr}.cont dl{grid-template-columns:1fr;gap:0}.cont dd{margin-bottom:12px}}
-@media(prefers-reduced-motion:reduce){#pliego *{animation:none!important}.float,.ig,.tile img{transition:none}}
+@media(prefers-reduced-motion:reduce){#pliego *{animation:none!important}.tile img{transition:none}}
 </style>
 </head>
 <body class="t-blanca">
@@ -182,7 +185,7 @@ footer img{height:40px;width:auto}
 <style>.demo-bar{background:#141414;color:#fff;font:500 14px/1.4 Inter,sans-serif;padding:8px 16px;text-align:center}
 #demo-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:50;max-width:min(92vw,420px);background:#141414;color:#fff;font:500 15px/1.45 Inter,sans-serif;padding:12px 16px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.25);white-space:pre-line}</style>
 <script>{const t=document.getElementById('demo-toast');let h;window.__demo=m=>{t.textContent=m;t.hidden=false;clearTimeout(h);h=setTimeout(()=>{t.hidden=true},3500)};
-document.addEventListener('click',e=>{const g=e.target.closest('a[data-ig]');if(g&&!g.href.startsWith('https://www.instagram.com/')){e.preventDefault();window.__demo('En la web final, esto abre el Instagram de la gráfica.');return}const a=e.target.closest('a[href^="https://wa.me"],a[href^="tel:"]');if(!a)return;e.preventDefault();window.__demo(a.href.startsWith('tel:')?'En la web final, esto llama a la gráfica.':'En la web final, esto abre WhatsApp con el mensaje ya escrito.')},true);}</script>
+document.addEventListener('click',e=>{const g=e.target.closest('a[data-ig]');if(g&&!g.href.startsWith('https://www.instagram.com/')){e.preventDefault();window.__demo('En la web final, esto abre el Instagram de la gráfica.');return}const a=e.target.closest('a[href^="https://wa.me"],a[href^="tel:"],a[href^="mailto:"]');if(!a)return;e.preventDefault();window.__demo(a.href.startsWith('tel:')?'En la web final, esto llama a la gráfica.':a.href.startsWith('mailto:')?'En la web final, esto abre el mail para escribirnos.':'En la web final, esto abre WhatsApp con el mensaje ya escrito.')},true);}</script>
 
 
 <header class="top">
@@ -321,7 +324,7 @@ document.addEventListener('click',e=>{const g=e.target.closest('a[data-ig]');if(
             <dt>Dirección</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=H.+Malvino+2740,+C%C3%B3rdoba" target="_blank" rel="noopener">H. Malvino 2740, Córdoba</a></dd>
             <dt>Horario</dt><dd>Lunes a viernes, de 9 a 13 y de 15 a 18 h</dd>
             <dt>Teléfono</dt><dd><a href="tel:+543518816675">0351 881-6675</a></dd>
-            <dt>Mail</dt><dd><a href="mailto:info@ip3grafica.com">info@ip3grafica.com</a></dd>
+            <dt>Mail</dt><dd><a href="mailto:ip3impresion@gmail.com">ip3impresion@gmail.com</a></dd>
           </dl>
           <a class="wa" href="#" data-wa="Hola IP3, quiero hacer una consulta.">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
@@ -335,7 +338,7 @@ document.addEventListener('click',e=>{const g=e.target.closest('a[data-ig]');if(
         <h2>Preguntas frecuentes</h2>
         <div>
           <details><summary>¿Cuánto tarda?</summary><p>Las tarjetas pueden salir en el día. Para el resto te damos la fecha junto con el presupuesto.</p></details>
-          <details><summary>¿Cómo mando el archivo?</summary><p>Por WhatsApp o a info@ip3grafica.com, mejor en PDF. Si no sabés si está bien preparado, mandalo igual y lo revisamos.</p></details>
+          <details><summary>¿Cómo mando el archivo?</summary><p>Por WhatsApp o a ip3impresion@gmail.com, mejor en PDF. Si no sabés si está bien preparado, mandalo igual y lo revisamos.</p></details>
           <details><summary>¿Cómo pago y cómo lo recibo?</summary><p>Podés pagar con MercadoPago. Lo retirás en H. Malvino 2740 o coordinamos el envío por WhatsApp.</p></details>
         </div>
       </div>
@@ -348,21 +351,22 @@ document.addEventListener('click',e=>{const g=e.target.closest('a[data-ig]');if(
   <span>IP3 Gráfica, imprenta en Córdoba. H. Malvino 2740. <a href="tel:+543518816675">0351 881-6675</a></span>
 </footer>
 
-<a class="wa float" id="float" href="#" data-wa="Hola IP3, quiero hacer una consulta." aria-label="Escribinos por WhatsApp">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
-  WhatsApp</a>
-
-<a class="ig" href="#" data-ig aria-label="Instagram de IP3 Gráfica" title="Instagram">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+<!-- Barra de contacto: siempre visible. En el celu va abajo de todo; en la compu, abajo a la derecha -->
+<nav class="dock" aria-label="Contacto">
+  <a href="#" data-ig aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+  <a href="#" data-fb aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M17 3h-3a4.5 4.5 0 0 0-4.5 4.5V10H7v3.5h2.5V21h3.5v-7.5h3l.5-3.5H13V7.8a.8.8 0 0 1 .8-.8H17z"/></svg></a>
+  <a href="mailto:ip3impresion@gmail.com?subject=Consulta%20desde%20la%20web" aria-label="Mail: ip3impresion@gmail.com" title="ip3impresion@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6.5L21 7"/></svg></a>
+  <a class="d-wa" href="#" data-wa="Hola IP3, quiero hacer una consulta."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a>
+</nav>
 
 <script>
 {
   const WA = '5493518816675';
-  const IG = 'ip3grafica'; // usuario de Instagram de la gráfica, sin @
-  document.querySelectorAll('[data-ig]').forEach(a => {
-    if (IG) { a.href = `https://www.instagram.com/${IG}/`; a.target = '_blank'; a.rel = 'noopener'; }
-    else a.addEventListener('click', e => e.preventDefault());
-  });
+  const IG = 'ip3grafica'; // usuario de Instagram, sin @
+  const FB = 'ip3grafica'; // página de Facebook (lo que va después de facebook.com/)
+  const red = (sel, url) => document.querySelectorAll(sel).forEach(a => { a.href = url; a.target = '_blank'; a.rel = 'noopener'; });
+  red('[data-ig]', `https://www.instagram.com/${IG}/`);
+  red('[data-fb]', `https://www.facebook.com/${FB}`);
   const waURL = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
   document.querySelectorAll('[data-wa]').forEach(a => {
     a.href = waURL(a.dataset.wa);
@@ -390,15 +394,6 @@ document.addEventListener('click',e=>{const g=e.target.closest('a[data-ig]');if(
   };
   window.addEventListener('hashchange', show);
   show();
-
-  // Botón flotante: aparece cuando el botón principal no está a la vista
-  const float = document.getElementById('float');
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(([e]) => float.classList.toggle('show', !e.isIntersecting));
-    io.observe(document.getElementById('cta'));
-  } else {
-    float.classList.add('show');
-  }
 
   // Abierto o cerrado, con la hora de Córdoba (no contempla feriados)
   const estado = document.getElementById('estado');
